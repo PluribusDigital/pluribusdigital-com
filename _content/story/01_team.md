@@ -104,5 +104,13 @@ Having worked across industries on both the East and West Coasts, Halai brings a
   blurb=""
 %}
 
+{% include component_image_card.html
+  title="Ari Hershowitz"
+  subtitle="Director, Software Engineering"
+  corner="ltblue"
+  img_url="img/team/AriH.jpg"
+  blurb=""
+%}
+
 
 </div>
